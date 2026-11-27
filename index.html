@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio profissional de Judson Vital da Silva — Infraestrutura de TI, Administração de Sistemas e Desenvolvimento Web." />
+  <meta name="author" content="Judson Vital da Silva" />
+  <meta property="og:title" content="Judson Vital | Infraestrutura de TI, Sistemas & Desenvolvimento" />
+  <meta property="og:description" content="Mais de 4 anos de experiência prática em servidores Linux/Windows, virtualização Proxmox, redes, diretórios e desenvolvimento web." />
+  <meta property="og:type" content="website" />
+  <title>Judson Vital — Infraestrutura de TI, Sistemas & Desenvolvimento</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Grid & Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo" aria-label="Judson Vital - Início">
+        <span class="logo-bracket">&lt;</span>judson<span class="logo-accent">.vital</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#experiencia" class="nav-link">Experiência</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#formacao" class="nav-link">Formação & Certificações</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contato" class="btn btn-sm btn-primary nav-cta">Falar comigo</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>Natal/RN · Infraestrutura, Sistemas &amp; Desenvolvimento</span>
+          </div>
+
+          <h1 class="hero-title">
+            Judson <span class="text-gradient">Vital</span>
+          </h1>
+
+          <p class="hero-headline">
+            Infraestrutura de TI, Administração de Sistemas e Desenvolvimento Web
+          </p>
+
+          <p class="hero-description">
+            Mais de 4 anos de experiência prática construindo e mantendo servidores Linux/Windows, ambientes virtualizados com Proxmox VE, serviços de diretório, redes corporativas e aplicações web internas.
+          </p>
+
+          <div class="hero-cta">
+            <a href="./curriculo-judson-vital.pdf" download class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Baixar Currículo (PDF)
+            </a>
+            <a href="#projetos" class="btn btn-secondary">
+              Ver Projetos
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/vitaljudson" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/judson-vital-5705a5188" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a href="http://lattes.cnpq.br/5014977417675580" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Currículo Lattes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              Lattes
+            </a>
+            <a href="mailto:judsonsilvavital@gmail.com" class="social-pill" aria-label="E-mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              E-mail
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Card (Avatar + System Status Terminal) -->
+        <div class="hero-visual reveal">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">judson@infra-rn:~</span>
+            </div>
+
+            <div class="terminal-profile">
+              <img
+                src="https://github.com/vitaljudson.png"
+                alt="Foto de perfil de Judson Vital"
+                class="profile-avatar"
+                onerror="this.style.display='none'"
+              />
+              <div>
+                <div class="profile-name">Judson Vital da Silva</div>
+                <div class="profile-role">BTI (UFRN) · Técnico em Informática (IFRN)</div>
+              </div>
+            </div>
+
+            <div class="terminal-body">
+              <div class="term-line">
+                <span class="term-prompt">$</span>
+                <span class="term-cmd">hostnamectl --profile</span>
+              </div>
+              <div class="term-output">
+                <div><span class="term-key">Atuação:</span> SEPLAN/RN &amp; STI/UFRN</div>
+                <div><span class="term-key">Core Infra:</span> Proxmox VE · Debian · RAID · Samba 4</div>
+                <div><span class="term-key">Serviços:</span> Zabbix · GLPI · TrueNAS · DHCP/DNS</div>
+                <div><span class="term-key">Dev Stack:</span> PHP · MariaDB · HTML/CSS/JS · C++</div>
+                <div><span class="term-key">Certificação:</span> Google IT Support · IFRS Windows Server</div>
+              </div>
+              <div class="term-line">
+                <span class="term-prompt">$</span>
+                <span class="term-cmd">uptime --career</span>
+              </div>
+              <div class="term-output">
+                <span class="term-ok">● ONLINE</span> — 4+ anos em operações críticas de TI
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // SOBRE MIM</span>
+          <h2 class="section-title">Da camada física ao sistema em produção</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Sou <strong>Técnico em Informática pelo IFRN</strong> e graduando no <strong>Bacharelado em Tecnologia da Informação (BTI) pela UFRN</strong>, com mais de 4 anos de atuação prática em Infraestrutura de TI, Administração de Sistemas e Suporte Técnico.
+            </p>
+            <p>
+              Na <strong>SEPLAN/RN</strong>, atuo diretamente na sustentação e modernização da infraestrutura — desde o provisionamento <em>bare-metal</em> de servidores (RAID e Proxmox VE) e migração de ambientes legados para software livre em produção, até a arquitetura de hospedagem de sistemas estaduais como o <strong>SiGDO (Diário Oficial do RN)</strong> e o desenvolvimento de aplicações web internas.
+            </p>
+            <p>
+              Paralelamente, integro desde 2021 a equipe de suporte e manutenção da <strong>STI/UFRN</strong>. Meu diferencial está em conectar a visão de servidor, rede e segurança com o desenvolvimento de software para entregar ambientes estáveis, seguros e soluções reais para o dia a dia operacional.
+            </p>
+          </div>
+
+          <div class="stats-grid reveal">
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Anos de experiência prática em TI</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">Zero</span>
+              <span class="stat-label">Perda de dados na migração crítica da SEPLAN/RN</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">GT Oficial</span>
+              <span class="stat-label">Portaria no Diário Oficial do RN (SiGDO)</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">Google IT</span>
+              <span class="stat-label">Certificação Profissional &amp; Badge Verificado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // EXPERIÊNCIA PROFISSIONAL</span>
+          <h2 class="section-title">Trajetória prática em ambientes reais</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Estagiário de Infraestrutura de TI</h3>
+                  <p class="timeline-org">Secretaria de Estado do Planejamento, do Orçamento e Gestão (SEPLAN/RN) · via EGRN</p>
+                </div>
+                <span class="timeline-date">05/2025 — Atual</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Provisionamento <em>bare-metal</em> de servidor dedicado do zero (configuração de arranjos RAID, instalação e parametrização do Proxmox VE) e administração de servidores Linux (Debian).</li>
+                <li>Migração completa de serviços críticos de um Windows Server 2008 legado em desktop para pilha em software livre em produção — Samba 4 (Active Directory), ISC-DHCP, DNS, Zabbix, GLPI (VM dedicada) e TrueNAS — com janelas reduzidas de manutenção e zero perda de dados.</li>
+                <li>Membro técnico do Grupo de Trabalho oficial do <strong>SiGDO (Diário Oficial do RN)</strong>, atuando na análise de infraestrutura e arquitetura de hospedagem.</li>
+                <li>Configuração de servidores web (Apache e Nginx), conectividade e segurança física/lógica de redes, gestão de chamados no GLPI e desenvolvimento/manutenção de sistemas internos.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">Proxmox VE</span>
+                <span class="tag">Debian</span>
+                <span class="tag">RAID</span>
+                <span class="tag">Samba 4 AD</span>
+                <span class="tag">Zabbix</span>
+                <span class="tag">GLPI</span>
+                <span class="tag">TrueNAS</span>
+                <span class="tag">Apache/Nginx</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Suporte Técnico e Manutenção em TI</h3>
+                  <p class="timeline-org">Superintendência de Tecnologia da Informação (STI) — UFRN</p>
+                </div>
+                <span class="timeline-date">12/2021 — Atual</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Manutenção corretiva e preventiva de estações de trabalho, hardware, periféricos e sistemas operacionais.</li>
+                <li>Atendimento técnico presencial e remoto a usuários da comunidade universitária.</li>
+                <li>Gerenciamento de contas de e-mail institucional (UFRNet) e operações administrativas no SIPAC/UFRN.</li>
+                <li>Instalação, reaproveitamento e controle de inventário de equipamentos e componentes eletrônicos.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">Suporte N1/N2</span>
+                <span class="tag">Hardware</span>
+                <span class="tag">Windows &amp; Linux</span>
+                <span class="tag">UFRNet</span>
+                <span class="tag">SIPAC/UFRN</span>
+                <span class="tag">Inventário</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-tag">03 // PROJETOS EM DESTAQUE</span>
+            <h2 class="section-title">Entregas de infraestrutura e desenvolvimento</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrar projetos por categoria">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="infra">Infraestrutura</button>
+            <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 (Featured) -->
+          <article class="project-card project-featured reveal" data-category="infra">
+            <div class="project-top">
+              <span class="project-badge badge-infra">Infraestrutura · Caso Principal</span>
+              <span class="project-year">SEPLAN/RN</span>
+            </div>
+            <h3 class="project-title">Modernização e Migração de Infraestrutura Crítica</h3>
+            <div class="project-details">
+              <p><strong>Problema:</strong> Serviços essenciais da secretaria rodavam em um Windows Server 2008 legado em um computador desktop, sem redundância, monitoramento ou estrutura básica de servidores.</p>
+              <p><strong>Solução:</strong> Provisionamento <em>bare-metal</em> completo de servidor dedicado do zero (arranjos RAID + instalação e configuração do Proxmox VE), seguido pela migração em produção — com janelas curtas de manutenção e zero perda de dados — para uma arquitetura em software livre conduzida junto à subcoordenação de TI.</p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">RAID</span>
+              <span class="tag">Proxmox VE</span>
+              <span class="tag">Debian</span>
+              <span class="tag">Samba 4 (AD DC)</span>
+              <span class="tag">ISC-DHCP</span>
+              <span class="tag">DNS</span>
+              <span class="tag">Zabbix</span>
+              <span class="tag">GLPI (VM)</span>
+              <span class="tag">TrueNAS</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="infra">
+            <div class="project-top">
+              <span class="project-badge badge-infra">Infraestrutura · GT Oficial</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Arquitetura e Hospedagem — SiGDO (Diário Oficial do RN)</h3>
+            <div class="project-details">
+              <p><strong>Problema:</strong> Estruturar um ambiente seguro, disponível e rastreável para hospedar o novo sistema de gestão e publicação de atos oficiais do Estado (DEI / GAC / SEPLAN).</p>
+              <p><strong>Solução:</strong> Atuação na equipe técnica oficial do Grupo de Trabalho (Portaria Conjunta-SEI nº 5/2026), realizando análise de infraestrutura, definição de hospedagem e gerenciamento dos ambientes.</p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Linux</span>
+              <span class="tag">Virtualização</span>
+              <span class="tag">Hospedagem</span>
+              <span class="tag">Disponibilidade</span>
+            </div>
+            <div class="project-links">
+              <a href="https://deirn.sdoe.com.br/diariooficialweb/#/checar-autenticidade?codigo=CYTLRBF81U-4DL90BM78K-P2TH9ZW2VI" target="_blank" rel="noopener noreferrer" class="project-link">
+                Validar Portaria no Diário Oficial
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-top">
+              <span class="project-badge badge-dev">Desenvolvimento Web</span>
+              <span class="project-year">Sistema Interno</span>
+            </div>
+            <h3 class="project-title">Sistema de Gestão de Frota (sistema-frota)</h3>
+            <div class="project-details">
+              <p><strong>Problema:</strong> Controle descentralizado de reservas de veículos, motoristas fixos e manutenções gerava retrabalho e falta de histórico consolidado.</p>
+              <p><strong>Solução:</strong> Desenvolvimento e manutenção de aplicação web com agendamento de veículos, registro de manutenções e controle de acesso baseado em perfis de usuário.</p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">PHP</span>
+              <span class="tag">MariaDB</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-top">
+              <span class="project-badge badge-dev">Sistemas Embarcados</span>
+              <span class="project-year">GitHub</span>
+            </div>
+            <h3 class="project-title">Carro Robô de Monitoramento Agrícola</h3>
+            <div class="project-details">
+              <p><strong>Problema:</strong> Necessidade de monitorar áreas agrícolas de forma automatizada com hardware acessível e baixo custo operacional.</p>
+              <p><strong>Solução:</strong> Protótipo embarcado em Arduino com lógica de movimentação e leitura de sensores desenvolvida em C++.</p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Hardware</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/vitaljudson/Carro-robo-de-monitoramento-agricola" target="_blank" rel="noopener noreferrer" class="project-link">
+                Ver repositório no GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-top">
+              <span class="project-badge badge-dev">Front-end Web</span>
+              <span class="project-year">GitHub</span>
+            </div>
+            <h3 class="project-title">DomainCheap</h3>
+            <div class="project-details">
+              <p><strong>Problema:</strong> Construir uma vitrine web objetiva e responsiva para apresentação e venda de domínios na web.</p>
+              <p><strong>Solução:</strong> Interface comercial limpa, estruturada com foco em navegação direta e clareza visual.</p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/vitaljudson/domainCheap" target="_blank" rel="noopener noreferrer" class="project-link">
+                Ver repositório no GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="habilidades">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // HABILIDADES TÉCNICAS</span>
+          <h2 class="section-title">Stack organizada por domínio</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            </div>
+            <h3>Infraestrutura &amp; Servidores</h3>
+            <div class="tag-list">
+              <span class="tag">Proxmox VE</span>
+              <span class="tag">Debian Linux</span>
+              <span class="tag">Windows Server</span>
+              <span class="tag">RAID / Bare-Metal</span>
+              <span class="tag">Active Directory</span>
+              <span class="tag">Samba 4 (AD DC)</span>
+              <span class="tag">ISC-DHCP &amp; DNS</span>
+              <span class="tag">Apache &amp; Nginx</span>
+              <span class="tag">TrueNAS</span>
+              <span class="tag">IIS</span>
+              <span class="tag">Redes &amp; Hardware</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Desenvolvimento</h3>
+            <div class="tag-list">
+              <span class="tag">PHP</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Java</span>
+              <span class="tag">C++ (Arduino)</span>
+              <span class="tag">Node-RED</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>Banco de Dados</h3>
+            <div class="tag-list">
+              <span class="tag">MariaDB</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Modelagem Relacional</span>
+              <span class="tag">Administração de Instâncias</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Monitoramento, Ferramentas &amp; DevOps</h3>
+            <div class="tag-list">
+              <span class="tag">Zabbix</span>
+              <span class="tag">GLPI</span>
+              <span class="tag">Docker &amp; Compose</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">OpenSSH</span>
+              <span class="tag">PowerShell</span>
+              <span class="tag">Dell iDRAC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // FORMAÇÃO, CERTIFICAÇÕES &amp; RECONHECIMENTOS</span>
+          <h2 class="section-title">Base acadêmica e credenciais verificáveis</h2>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Left Column: Education & Official Recognition -->
+          <div class="edu-column reveal">
+            <h3 class="subsection-title">Formação Acadêmica</h3>
+
+            <div class="edu-card">
+              <span class="edu-period">2021 — Em andamento</span>
+              <h4>Bacharelado em Tecnologia da Informação (BTI)</h4>
+              <p>Universidade Federal do Rio Grande do Norte (UFRN) · Instituto Metrópole Digital</p>
+            </div>
+
+            <div class="edu-card">
+              <span class="edu-period">Concluído em 2021</span>
+              <h4>Técnico de Nível Médio Integrado em Informática</h4>
+              <p>Instituto Federal do Rio Grande do Norte (IFRN) · Campus João Câmara</p>
+            </div>
+
+            <h3 class="subsection-title mt-lg">Reconhecimento Institucional</h3>
+
+            <div class="edu-card edu-highlight">
+              <span class="edu-period">Set/2026 · Diário Oficial do RN</span>
+              <h4>Portaria Conjunta-SEI nº 5/2026 (GAC / SEPLAN)</h4>
+              <p>Designado como membro da equipe técnica do Grupo de Trabalho responsável pelo desenvolvimento e implantação da solução tecnológica do Diário Oficial do Estado (DEI) — serviço público relevante.</p>
+              <a href="https://deirn.sdoe.com.br/diariooficialweb/#/checar-autenticidade?codigo=CYTLRBF81U-4DL90BM78K-P2TH9ZW2VI" target="_blank" rel="noopener noreferrer" class="verify-link">
+                Verificar autenticidade no SDOE ↗
+              </a>
+            </div>
+
+            <h3 class="subsection-title mt-lg">Eventos &amp; Atualização Técnica</h3>
+            <ul class="compact-events">
+              <li><strong>CGTIC Tech Talks das Federais</strong> — 3 edições (Abr, Jun e Set/2026)</li>
+              <li><strong>TECNICAMENTE! — STI/UFRN</strong> (Abr/2025) · <a href="https://sigeventos.ufrn.br/sigeventos/documentos" target="_blank" rel="noopener noreferrer">Validar</a></li>
+              <li><strong>Webinar: Introdução ao Node-RED com Arduino</strong> — IFRN (Mai/2020)</li>
+            </ul>
+          </div>
+
+          <!-- Right Column: Certifications -->
+          <div class="cert-column reveal">
+            <h3 class="subsection-title">Certificações Técnicas</h3>
+
+            <div class="cert-list">
+              <!-- Google IT Support -->
+              <div class="cert-card cert-featured">
+                <div class="cert-header">
+                  <div>
+                    <h4>Google IT Support Professional Certificate</h4>
+                    <p class="cert-meta">Google / Coursera · Ago/2026 · Programa completo (5 cursos)</p>
+                  </div>
+                  <div class="cert-actions">
+                    <a href="https://www.credly.com/go/9PIXmUiP" target="_blank" rel="noopener noreferrer" class="verify-badge">Badge Credly ↗</a>
+                    <a href="https://coursera.org/verify/professional-cert/R0YI5GRFHPVC" target="_blank" rel="noopener noreferrer" class="verify-badge">Coursera ↗</a>
+                  </div>
+                </div>
+                <details class="cert-details">
+                  <summary>Ver os 5 módulos concluídos com links de verificação</summary>
+                  <ul>
+                    <li><a href="https://coursera.org/verify/2Q2DAWMS295W" target="_blank" rel="noopener noreferrer">Technical Support Fundamentals ↗</a></li>
+                    <li><a href="https://coursera.org/verify/3GZ728CL6XQ3" target="_blank" rel="noopener noreferrer">The Bits and Bytes of Computer Networking ↗</a></li>
+                    <li><a href="https://coursera.org/verify/PONRBHUFEP4H" target="_blank" rel="noopener noreferrer">Operating Systems and You: Becoming a Power User ↗</a></li>
+                    <li><a href="https://coursera.org/verify/RQEDDA2EV85J" target="_blank" rel="noopener noreferrer">System Administration and IT Infrastructure Services ↗</a></li>
+                    <li><a href="https://coursera.org/verify/0YR9LZNFRCCE" target="_blank" rel="noopener noreferrer">IT Security: Defense against the digital dark arts ↗</a></li>
+                  </ul>
+                </details>
+              </div>
+
+              <!-- Windows Server Installation -->
+              <div class="cert-card">
+                <div class="cert-header">
+                  <div>
+                    <h4>Windows Server 2016: Instalação e Administração</h4>
+                    <p class="cert-meta">IFRS · Mar/2025 · 40h · Aproveitamento 93,33%</p>
+                    <p class="cert-sub">Discos, Servidor de Arquivos, DHCP, IIS e Administração</p>
+                  </div>
+                  <span class="cert-code" title="Código do certificado digital">Cód: 67cefbe2</span>
+                </div>
+              </div>
+
+              <!-- Windows Server AD -->
+              <div class="cert-card">
+                <div class="cert-header">
+                  <div>
+                    <h4>Windows Server 2016: Active Directory</h4>
+                    <p class="cert-meta">IFRS · Mar/2025 · 40h · Aproveitamento 81,67%</p>
+                    <p class="cert-sub">Instalação AD, GPOs, Backup/Recovery, Relações de Confiança</p>
+                  </div>
+                  <span class="cert-code" title="Código do certificado digital">Cód: 67caea58</span>
+                </div>
+              </div>
+
+              <!-- IFRN Redes -->
+              <div class="cert-card">
+                <div class="cert-header">
+                  <div>
+                    <h4>Instalador e Reparador de Redes de Computadores</h4>
+                    <p class="cert-meta">IFRN (Programa Novos Caminhos) · 2020 · 210h</p>
+                  </div>
+                  <a href="https://suap.ifrn.edu.br/comum/autenticar_documento/" target="_blank" rel="noopener noreferrer" class="verify-badge" title="Código: f8bc180">SUAP (f8bc180) ↗</a>
+                </div>
+              </div>
+
+              <!-- Montagem -->
+              <div class="cert-card">
+                <div class="cert-header">
+                  <div>
+                    <h4>Montagem e Manutenção de Computadores</h4>
+                    <p class="cert-meta">Formação Técnica Complementar · 180h</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Java -->
+              <div class="cert-card">
+                <div class="cert-header">
+                  <div>
+                    <h4>Java Básico</h4>
+                    <p class="cert-meta">Curso em Vídeo · Set/2018 · 40h · Aproveitamento 100%</p>
+                  </div>
+                  <a href="https://www.cursoemvideo.com/validador" target="_blank" rel="noopener noreferrer" class="verify-badge" title="Código: 4110-2426-228278">Validar ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contato">
+      <div class="container">
+        <div class="contact-box reveal">
+          <span class="section-tag">06 // CONTATO</span>
+          <h2 class="section-title">Vamos conversar?</h2>
+          <p class="contact-desc">
+            Aberto a oportunidades em Infraestrutura de TI, Administração de Sistemas, Redes e Desenvolvimento. Escolha o canal mais prático para você:
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:judsonsilvavital@gmail.com" class="contact-value">judsonsilvavital@gmail.com</a>
+              <button class="copy-btn" id="copyEmailBtn" data-email="judsonsilvavital@gmail.com">
+                Copiar e-mail
+              </button>
+            </div>
+
+            <a href="https://wa.me/5584992003894" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+              <span class="contact-label">WhatsApp / Telefone</span>
+              <span class="contact-value">(84) 99200-3894</span>
+              <span class="contact-action">Enviar mensagem ↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/judson-vital-5705a5188" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">/in/judson-vital</span>
+              <span class="contact-action">Conectar ↗</span>
+            </a>
+
+            <a href="https://github.com/vitaljudson" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">@vitaljudson</span>
+              <span class="contact-action">Ver repositórios ↗</span>
+            </a>
+
+            <a href="http://lattes.cnpq.br/5014977417675580" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+              <span class="contact-label">Currículo Lattes</span>
+              <span class="contact-value">CNPq / Acadêmico</span>
+              <span class="contact-action">Acessar currículo ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> Judson Vital da Silva · Natal, RN</p>
+      <a href="#inicio" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
